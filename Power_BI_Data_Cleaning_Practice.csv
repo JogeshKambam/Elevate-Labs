@@ -1,0 +1,501 @@
+﻿Order_ID,Order_Date,Customer_Name,Customer_Email,City,Category,Product,Quantity,Units_price,Discount_Percent,Payment_Mode,Order_Status,Delivery_days.1
+ORD0010,26-10-2025,Priya Reddy,customer10@example.com,Vijayawada,Beauty,Sunscreen,4,1499,5,Debit Card,Cancelled,2
+ORD0019,05-05-2025,Aarav Sharma,customer19@example.com,Vijayawada,Home & Kitchen,Bottle,4,2499,5,Credit Card,Cancelled,7
+ORD0020,28-01-2025,Ananya Das,customer20@example.com,Chennai,Grocery,Coffee,1,199,15,Cash,Cancelled,2
+ORD0021,13-03-2025,Sneha Rao,customer21@example.com,Vijayawada,Clothing,Jeans,4,499,10,Credit Card,Cancelled,2
+ORD0029,06-10-2025,Rahul Kumar,customer29@example.com,Bengaluru,Grocery,Rice,3,199,20,Credit Card,Cancelled,3
+ORD0032,15-10-2025,Ananya Das,customer32@example.com,Vijayawada,Grocery,Cooking Oil,1,299,0,Credit Card,Cancelled,9
+ORD0033,07-03-2025,Aarav Sharma,customer33@example.com,Bengaluru,Electronics,Power Bank,1,999,10,Credit Card,Cancelled,4
+ORD0035,08-05-2025,Sneha Rao,customer35@example.com,Vijayawada,Electronics,Headphones,3,499,0,Debit Card,Cancelled,8
+ORD0039,23-10-2025,Ananya Das,customer39@example.com,Mumbai,Beauty,Sunscreen,2,999,0,Upi,Cancelled,1
+ORD0042,08-10-2025,Priya Reddy,customer42@example.com,Mumbai,Beauty,Sunscreen,1,999,10,Debit Card,Cancelled,10
+ORD0043,15-08-2025,Sneha Rao,customer43@example.com,Delhi,Beauty,Shampoo,4,799,20,Debit Card,Cancelled,2
+ORD0045,01-08-2025,Sneha Rao,customer45@example.com,Chennai,Clothing,Shoes,5,799,15,Upi,Cancelled,4
+ORD0048,13-05-2025,Sneha Rao,customer48@example.com,Vijayawada,Home & Kitchen,Cookware Set,2,999,20,Cash,Cancelled,5
+ORD0051,27-10-2025,Aarav Sharma,customer51@example.com,Vijayawada,Grocery,Power Bank,1,2499,15,Cash,Cancelled,5
+ORD0052,23-04-2025,Aarav Sharma,customer52@example.com,Chennai,Home & Kitchen,Mixer,3,2499,15,Credit Card,Cancelled,6
+ORD0053,07-03-2025,Kiran Patel,customer53@example.com,Delhi,Home & Kitchen,Bottle,5,199,15,Credit Card,Cancelled,2
+ORD0055,10-05-2025,Ananya Das,customer55@example.com,Chennai,Grocery,Rice,1,3999,0,Debit Card,Cancelled,6
+ORD0060,05-07-2025,Priya Reddy,customer60@example.com,Chennai,Home & Kitchen,Bedsheet,4,499,15,Upi,Cancelled,10
+ORD0061,31-10-2025,Aarav Sharma,customer61@example.com,Chennai,Beauty,Moisturizer,3,1499,5,Cash,Cancelled,8
+ORD0064,18-08-2025,Priya Reddy,customer64@example.com,Vijayawada,Beauty,Sunscreen,1,299,10,Cash,Cancelled,4
+ORD0065,11-10-2025,Ananya Das,customer65@example.com,Delhi,Grocery,Coffee,5,1499,15,Debit Card,Cancelled,6
+ORD0070,09-09-2025,Priya Reddy,customer70@example.com,Hyderabad,Home & Kitchen,Bedsheet,1,199,5,Upi,Cancelled,2
+ORD0076,11-02-2025,Ananya Das,customer76@example.com,Bengaluru,Home & Kitchen,Bedsheet,5,199,15,Cash,Cancelled,10
+ORD0082,06-09-2025,Priya Reddy,customer82@example.com,Vijayawada,Beauty,Shampoo,1,199,20,Debit Card,Cancelled,5
+ORD0084,05-09-2025,Kiran Patel,customer84@example.com,Mumbai,Grocery,Cooking Oil,4,799,15,Debit Card,Cancelled,7
+ORD0087,30-04-2025,Ananya Das,customer87@example.com,Vijayawada,Grocery,Biscuits,4,199,10,Credit Card,Cancelled,7
+ORD0088,19-01-2025,Sneha Rao,customer88@example.com,Delhi,Home & Kitchen,Bottle,2,1499,0,Credit Card,Cancelled,9
+ORD0089,21-03-2025,Rahul Kumar,customer89@example.com,Hyderabad,Home & Kitchen,Mixer,1,3999,10,Credit Card,Cancelled,2
+ORD0091,20-02-2025,Ananya Das,customer91@example.com,Delhi,Clothing,Kurta,1,3999,5,Upi,Cancelled,1
+ORD0094,11-05-2025,Ananya Das,customer94@example.com,Delhi,Home & Kitchen,Cookware Set,1,3999,10,Debit Card,Cancelled,2
+ORD0095,09-05-2025,Sneha Rao,customer95@example.com,Bengaluru,Home & Kitchen,Mixer,4,999,5,Debit Card,Cancelled,2
+ORD0104,20-02-2025,Aarav Sharma,customer104@example.com,Mumbai,Home & Kitchen,Bedsheet,4,2499,10,Credit Card,Cancelled,4
+ORD0110,15-09-2025,Rahul Kumar,customer110@example.com,Bengaluru,Home & Kitchen,Mixer,2,199,20,Upi,Cancelled,1
+ORD0111,25-02-2025,Aarav Sharma,customer111@example.com,Chennai,Electronics,Power Bank,4,3999,0,Cash,Cancelled,10
+ORD0114,18-02-2025,Ananya Das,customer114@example.com,Chennai,Grocery,Coffee,3,,10,Cash,Cancelled,6
+ORD0118,15-10-2025,Ananya Das,customer118@example.com,Mumbai,Grocery,Coffee,5,199,20,Credit Card,Cancelled,1
+ORD0122,07-11-2025,Priya Reddy,customer122@example.com,Delhi,Home & Kitchen,Bottle,4,2499,10,Cash,Cancelled,6
+ORD0123,27-09-2025,Sneha Rao,customer123@example.com,Hyderabad,Home & Kitchen,Bottle,3,199,5,Debit Card,Cancelled,1
+ORD0127,05-07-2025,Priya Reddy,customer127@example.com,Bengaluru,Electronics,Mouse,1,2499,0,Credit Card,Cancelled,10
+ORD0128,08-06-2025,Priya Reddy,customer128@example.com,Mumbai,Home & Kitchen,Bottle,3,799,10,Upi,Cancelled,9
+ORD0133,25-08-2025,Kiran Patel,customer133@example.com,Hyderabad,Electronics,Keyboard,5,199,15,Upi,Cancelled,6
+ORD0135,26-09-2025,Rahul Kumar,customer135@example.com,Delhi,Clothing,Kurta,5,499,10,Cash,Cancelled,7
+ORD0142,30-04-2025,Sneha Rao,customer142@example.com,Mumbai,Home & Kitchen,Cookware Set,5,799,10,Upi,Cancelled,6
+ORD0145,16-02-2025,Aarav Sharma,customer145@example.com,Mumbai,Home & Kitchen,Mixer,2,3999,10,Credit Card,Cancelled,1
+ORD0149,24-11-2025,Aarav Sharma,customer149@example.com,Hyderabad,Electronics,Mouse,5,3999,0,Credit Card,Cancelled,10
+ORD0156,23-06-2025,Rahul Kumar,customer156@example.com,Delhi,Home & Kitchen,Bedsheet,2,3999,15,Cash,Cancelled,45
+ORD0161,09-07-2025,Kiran Patel,customer161@example.com,Mumbai,Electronics,Keyboard,3,3999,150,Credit Card,Cancelled,9
+ORD0163,20-04-2025,Priya Reddy,customer163@example.com,Bengaluru,Electronics,Headphones,5,999,15,Debit Card,Cancelled,3
+ORD0164,15-02-2025,Kiran Patel,customer164@example.com,Chennai,Electronics,Power Bank,3,1499,0,Credit Card,Cancelled,5
+ORD0166,10-10-2025,Rahul Kumar,customer166@example.com,Bengaluru,Electronics,Mouse,2,299,0,Debit Card,Cancelled,8
+ORD0173,26-08-2025,Priya Reddy,customer173@example.com,Chennai,Clothing,Kurta,2,1499,20,Cash,Cancelled,6
+ORD0179,27-01-2025,Kiran Patel,customer179@example.com,Bengaluru,Home & Kitchen,Bedsheet,5,799,10,Upi,Cancelled,2
+ORD0182,23-09-2025,Kiran Patel,customer182@example.com,Delhi,Clothing,Jeans,4,499,20,Debit Card,Cancelled,6
+ORD0183,12-11-2025,Kiran Patel,customer183@example.com,Bengaluru,Beauty,Sunscreen,3,1499,20,Credit Card,Cancelled,10
+ORD0188,30-09-2025,Kiran Patel,customer188@example.com,Bengaluru,Home & Kitchen,Mixer,3,1499,10,Credit Card,Cancelled,4
+ORD0195,11-09-2025,Aarav Sharma,customer195@example.com,Vijayawada,Electronics,Bedsheet,2,999,150,Upi,Cancelled,10
+ORD0199,15-06-2025,Sneha Rao,customer199@example.com,Vijayawada,Electronics,Keyboard,2,199,10,Cod,Cancelled,8
+ORD0205,09-03-2025,Kiran Patel,customer205@example.com,Chennai,Beauty,Face Wash,5,2499,15,Upi,Cancelled,9
+ORD0208,13-07-2025,Priya Reddy,customer208@example.com,Bengaluru,Home & Kitchen,Bedsheet,4,299,20,Cash,Cancelled,2
+ORD0210,27-06-2025,Ananya Das,customer210@example.com,Vijayawada,Home & Kitchen,Bottle,2,499,5,Credit Card,Cancelled,1
+ORD0212,21-03-2025,Priya Reddy,customer212@example.com,Vijayawada,Electronics,Power Bank,2,,0,Upi,Cancelled,4
+ORD0214,12-10-2025,Ananya Das,customer214@example.com,Mumbai,Beauty,Sunscreen,4,199,10,Credit Card,Cancelled,9
+ORD0215,18-03-2025,Kiran Patel,customer215@example.com,Delhi,Grocery,Biscuits,3,2499,5,Cash,Cancelled,4
+ORD0216,30-01-2025,Kiran Patel,customer216@example.com,Bengaluru,Clothing,Jeans,5,2499,15,Credit Card,Cancelled,7
+ORD0221,24-01-2025,Aarav Sharma,customer221@example.com,Bengaluru,Clothing,Kurta,5,799,5,Debit Card,Cancelled,9
+ORD0226,09-01-2025,Aarav Sharma,customer226@example.com,Delhi,Beauty,Moisturizer,1,2499,0,Cash,Cancelled,9
+ORD0229,10-10-2025,Ananya Das,customer229@example.com,Chennai,Electronics,Keyboard,4,199,0,Cash,Cancelled,2
+ORD0234,09-09-2025,Sneha Rao,customer.example.com,Delhi,Electronics,Mouse,2,1499,20,Debit Card,Cancelled,3
+ORD0236,12-06-2025,Aarav Sharma,customer236@example.com,Delhi,Home & Kitchen,Bedsheet,3,299,0,Credit Card,Cancelled,8
+ORD0240,22-05-2025,Aarav Sharma,customer240@example.com,Hyderabad,Clothing,Kurta,4,999,15,Credit Card,Cancelled,5
+ORD0242,21-06-2025,Rahul Kumar,customer242@example.com,Chennai,Beauty,Shampoo,4,499,10,Debit Card,Cancelled,8
+ORD0246,26-10-2025,Aarav Sharma,customer246@example.com,Hyderabad,Home & Kitchen,Bedsheet,4,2499,20,Cash,Cancelled,9
+ORD0253,15-01-2025,Kiran Patel,customer253@example.com,Delhi,Clothing,Shoes,5,799,15,Cash,Cancelled,7
+ORD0256,13-11-2025,Kiran Patel,customer256@example.com,Bengaluru,Electronics,Headphones,2,999,20,Debit Card,Cancelled,3
+ORD0258,06-04-2025,Priya Reddy,customer258@example.com,Vijayawada,Beauty,Sunscreen,4,499,20,Cash,Cancelled,5
+ORD0259,14-11-2025,Sneha Rao,customer259@example.com,Vijayawada,Clothing,Jeans,1,1499,0,Debit Card,Cancelled,4
+ORD0260,09-09-2025,Priya Reddy,customer260@example.com,Mumbai,Home & Kitchen,Bottle,4,3999,15,Cash,Cancelled,10
+ORD0264,26-03-2025,Priya Reddy,customer264@example.com,Vijayawada,Clothing,T-Shirt,5,499,5,Debit Card,Cancelled,10
+ORD0267,12-07-2025,Sneha Rao,customer267@example.com,Mumbai,Clothing,Kurta,4,299,0,Debit Card,Cancelled,6
+ORD0278,11-10-2025,Ananya Das,customer278@example.com,Delhi,Grocery,Coffee,5,999,0,Upi,Cancelled,4
+ORD0279,01-06-2025,Sneha Rao,customer279@example.com,Mumbai,Beauty,Face Wash,1,799,15,Credit Card,Cancelled,4
+ORD0281,07-02-2025,Rahul Kumar,customer281@example.com,Vijayawada,Beauty,Shampoo,1,299,0,Credit Card,Cancelled,1
+ORD0282,05-08-2025,Kiran Patel,customer282@example.com,Chennai,Electronics,Keyboard,4,299,20,Debit Card,Cancelled,5
+ORD0287,22-08-2025,Sneha Rao,customer287@example.com,Delhi,Beauty,Shampoo,5,1499,0,Upi,Cancelled,6
+ORD0292,08-07-2025,Ananya Das,customer292@example.com,Bengaluru,Beauty,Shampoo,5,3999,5,Credit Card,Cancelled,3
+ORD0294,09-09-2025,Aarav Sharma,customer294@example.com,Vijayawada,Electronics,Headphones,1,499,10,Credit Card,Cancelled,4
+ORD0295,13-02-2025,Priya Reddy,customer295@example.com,Chennai,Beauty,Sunscreen,5,299,20,Debit Card,Cancelled,2
+ORD0296,08-03-2025,Rahul Kumar,customer296@example.com,Mumbai,Beauty,Sunscreen,2,999,10,Upi,Cancelled,6
+ORD0301,22-02-2025,Aarav Sharma,customer301@example.com,Vijayawada,Beauty,Shampoo,2,299,0,Upi,Cancelled,3
+ORD0304,30-03-2025,Rahul Kumar,customer304@example.com,Hyderabad,Home & Kitchen,Bedsheet,3,799,5,Cash,Cancelled,8
+ORD0316,18-10-2025,Rahul Kumar,customer316@example.com,Delhi,Clothing,Jeans,-1,499,20,Upi,Cancelled,10
+ORD0322,26-03-2025,Aarav Sharma,customer322@example.com,Chennai,Beauty,Face Wash,5,2499,5,Upi,Cancelled,6
+ORD0328,29-10-2025,Kiran Patel,customer328@example.com,Hyderabad,Electronics,Mouse,2,199,15,Debit Card,Cancelled,9
+ORD0329,03-06-2025,Kiran Patel,customer329@example.com,Mumbai,Home & Kitchen,Cookware Set,1,2499,0,Credit Card,Cancelled,2
+ORD0332,27-02-2025,Kiran Patel,customer332@example.com,Chennai,Beauty,Face Wash,4,499,5,Upi,Cancelled,2
+ORD0337,22-09-2025,Priya Reddy,customer337@example.com,Vijayawada,Home & Kitchen,Bottle,3,199,20,Cash,Cancelled,5
+ORD0347,18-07-2025,Ananya Das,customer347@example.com,Bengaluru,Grocery,Cooking Oil,1,799,10,Cash,Cancelled,9
+ORD0354,08-08-2025,Aarav Sharma,customer354@example.com,Delhi,Home & Kitchen,Cookware Set,4,2499,0,Cash,Cancelled,6
+ORD0361,23-02-2025,Aarav Sharma,customer361@example.com,Mumbai,Grocery,Rice,5,299,10,Credit Card,Cancelled,8
+ORD0363,19-06-2025,Ananya Das,customer363@example.com,Chennai,Beauty,Face Wash,2,199,0,Credit Card,Cancelled,2
+ORD0371,18-03-2025,Ananya Das,customer371@example.com,Chennai,Clothing,Jeans,5,199,0,Debit Card,Cancelled,9
+ORD0373,not available,Kiran Patel,customer373@example.com,Mumbai,Clothing,Shoes,1,3999,15,Cash,Cancelled,2
+ORD0376,06-07-2025,Ananya Das,customer376@example.com,Chennai,Clothing,Jeans,4,299,0,Debit Card,Cancelled,1
+ORD0379,23-08-2025,Aarav Sharma,customer379@example.com,Hyderabad,Home & Kitchen,Bottle,5,499,15,Upi,Cancelled,9
+ORD0386,02-05-2025,Sneha Rao,customer386@example.com,Hyderabad,Home & Kitchen,Mixer,5,999,0,Credit Card,Cancelled,7
+ORD0389,23-05-2025,Priya Reddy,customer389@example.com,Chennai,Electronics,Power Bank,5,999,5,Upi,Cancelled,1
+ORD0394,12-05-2025,Kiran Patel,customer394@example.com,Chennai,Grocery,Coffee,5,999,0,Upi,Cancelled,9
+ORD0405,19-06-2025,Aarav Sharma,customer405@example.com,Hyderabad,Grocery,Coffee,3,499,5,Credit Card,Cancelled,10
+ORD0406,19-08-2025,Priya Reddy,customer406@example.com,Vijayawada,Electronics,Power Bank,3,999,20,Debit Card,Cancelled,6
+ORD0413,29-04-2025,Priya Reddy,customer413@example.com,Hyderabad,Grocery,Rice,1,999,10,Credit Card,Cancelled,4
+ORD0414,21-08-2025,Aarav Sharma,customer414@example.com,Bengaluru,Beauty,Moisturizer,1,199,10,Cash,Cancelled,5
+ORD0415,13-07-2025,Rahul Kumar,customer415@example.com,Mumbai,Beauty,Sunscreen,3,299,20,Credit Card,Cancelled,4
+ORD0418,03-09-2025,Priya Reddy,customer418@example.com,Bengaluru,Home & Kitchen,Mixer,4,799,20,Cod,Cancelled,1
+ORD0424,08-03-2025,Kiran Patel,na,Hyderabad,Beauty,Sunscreen,5,199,15,Upi,Cancelled,0
+ORD0433,06-01-2025,Aarav Sharma,customer433@example.com,Vijayawada,Electronics,Keyboard,2,999,5,Cash,Cancelled,10
+ORD0436,26-07-2025,Priya Reddy,customer436@example.com,Vijayawada,Grocery,Biscuits,5,199,10,Credit Card,Cancelled,9
+ORD0440,25-06-2025,Rahul Kumar,customer440@example.com,Bengaluru,Clothing,Kurta,1,499,15,Upi,Cancelled,4
+ORD0445,11-06-2025,Sneha Rao,customer445@example.com,Chennai,Clothing,T-Shirt,1,199,5,Upi,Cancelled,6
+ORD0449,13-09-2025,Rahul Kumar,customer449@example.com,Hyderabad,Home & Kitchen,Bedsheet,2,1499,15,Credit Card,Cancelled,9
+ORD0453,20-11-2025,Sneha Rao,customer453@example.com,Mumbai,Home & Kitchen,Mixer,2,499,10,Debit Card,Cancelled,
+ORD0455,27-03-2025,Ananya Das,customer455@example.com,Bengaluru,Home & Kitchen,Cookware Set,2,199,5,Cash,Cancelled,5
+ORD0456,22-02-2025,Kiran Patel,customer456@example.com,Vijayawada,Electronics,Headphones,1,299,15,Upi,Cancelled,1
+ORD0458,17-11-2025,Priya Reddy,customer458@example.com,Vijayawada,Clothing,T-Shirt,2,499,20,Debit Card,Cancelled,1
+ORD0459,04-10-2025,Ananya Das,customer459@example.com,Bengaluru,Grocery,Cooking Oil,3,3999,5,Cash,Cancelled,10
+ORD0462,03-06-2025,Kiran Patel,customer462@example.com,Delhi,Electronics,Keyboard,1,2499,10,Cash,Cancelled,1
+ORD0463,15-10-2025,Priya Reddy,customer463@example.com,Bengaluru,Grocery,Sunscreen,4,2499,5,Credit Card,Cancelled,7
+ORD0464,17-11-2025,Ananya Das,customer464@example.com,Hyderabad,Clothing,Kurta,2,999,10,Upi,Cancelled,7
+ORD0475,09-04-2025,Ananya Das,customer475@example.com,Delhi,Beauty,Shampoo,1,2499,10,Debit Card,Cancelled,5
+ORD0479,10-10-2025,Sneha Rao,customer479@example.com,Chennai,Beauty,Moisturizer,2,999,10,Credit Card,Cancelled,2
+ORD0481,27-09-2025,Rahul Kumar,customer481@example.com,Hyderabad,Electronics,Keyboard,5,999,0,Cash,Cancelled,10
+ORD0482,10-02-2025,Kiran Patel,customer482@example.com,Hyderabad,Electronics,Mouse,4,199,10,Credit Card,Cancelled,6
+ORD0486,30-06-2025,Sneha Rao,customer486@example.com,Delhi,Grocery,Biscuits,3,1499,10,Credit Card,Cancelled,6
+ORD0487,09-10-2025,Sneha Rao,customer487@example.com,Vijayawada,Beauty,Sunscreen,3,499,15,Credit Card,Cancelled,1
+ORD0492,03-03-2025,Aarav Sharma,customer492@example.com,Bengaluru,Grocery,Coffee,2,199,15,Cash,Cancelled,9
+ORD0495,15-05-2025,Sneha Rao,customer495@example.com,Mumbai,Home & Kitchen,Cookware Set,1,2499,20,Upi,Cancelled,3
+ORD0496,22-07-2025,Kiran Patel,customer496@example.com,Mumbai,Home & Kitchen,Cookware Set,5,799,20,Credit Card,Cancelled,4
+ORD0005,18-11-2025,Priya Reddy,customer5@example.com,Chennai,Electronics,Headphones,5,1499,20,Upi,Pending,1
+ORD0007,06-02-2025,Ananya Das,customer7@example.com,Bengaluru,Grocery,Cooking Oil,5,499,20,Credit Card,Pending,3
+ORD0014,08-09-2025,Rahul Kumar,customer14@example.com,Vijayawada,Grocery,Cooking Oil,,299,10,Upi,Pending,1
+ORD0034,14-10-2025,Priya Reddy,customer34@example.com,Delhi,Clothing,Jeans,4,499,5,Upi,Pending,7
+ORD0036,06-06-2025,Ananya Das,customer36@example.com,Vijayawada,Clothing,Jeans,2,799,0,Cash,Pending,7
+ORD0037,29-06-2025,Rahul Kumar,customer37@example.com,Bengaluru,Grocery,Rice,5,2499,20,Upi,Pending,2
+ORD0040,09-08-2025,Rahul Kumar,customer40@example.com,Mumbai,Beauty,Face Wash,1,1499,20,Credit Card,Pending,5
+ORD0041,26-07-2025,Sneha Rao,customer41@example.com,Bengaluru,Beauty,Sunscreen,3,499,5,Cash,Pending,3
+ORD0058,22-10-2025,Aarav Sharma,customer58@example.com,Hyderabad,Grocery,Cooking Oil,4,2499,5,Upi,Pending,2
+ORD0062,15-01-2025,Sneha Rao,customer62@example.com,Chennai,Clothing,Jeans,4,1499,5,Cash,Pending,6
+ORD0063,12-10-2025,Priya Reddy,customer63@example.com,Bengaluru,Grocery,Biscuits,1,799,0,Debit Card,Pending,8
+ORD0066,29-04-2025,Aarav Sharma,customer66@example.com,Bengaluru,Home & Kitchen,Cookware Set,1,799,10,Debit Card,Pending,4
+ORD0067,29-10-2025,Priya Reddy,customer67@example.com,Delhi,Clothing,Kurta,5,999,0,Cash,Pending,4
+ORD0069,29-08-2025,Priya Reddy,customer69@example.com,Hyderabad,Home & Kitchen,Bottle,4,3999,10,Upi,Pending,5
+ORD0078,03-04-2025,Aarav Sharma,customer78@example.com,Mumbai,Home & Kitchen,Mixer,5,2499,15,Cash,Pending,6
+ORD0080,10-05-2025,Kiran Patel,customer80@example.com,Chennai,Electronics,Headphones,3,299,15,Upi,Pending,9
+ORD0090,17-11-2025,Aarav Sharma,customer90@example.com,Delhi,Grocery,Cooking Oil,4,199,20,Cash,Pending,5
+ORD0092,03-07-2025,Priya Reddy,customer92@example.com,Bengaluru,Electronics,Mouse,3,2499,5,Upi,Pending,10
+ORD0096,01-06-2025,Aarav Sharma,customer96@example.com,Chennai,Grocery,T-Shirt,1,2499,10,Debit Card,Pending,10
+ORD0097,23-04-2025,Ananya Das,customer97@example.com,Bengaluru,Home & Kitchen,Bottle,2,999,5,Credit Card,Pending,1
+ORD0098,09-03-2025,Ananya Das,customer98@example.com,Chennai,Grocery,Biscuits,1,999,10,Upi,Pending,3
+ORD0099,26-03-2025,Ananya Das,customer99@example.com,Vijayawada,Clothing,Kurta,3,499,10,Debit Card,Pending,2
+ORD0101,15-05-2025,Aarav Sharma,customer101@example.com,Hyderabad,Beauty,Shampoo,5,2499,10,Cash,Pending,8
+ORD0105,20-02-2025,Sneha Rao,customer105@example.com,Chennai,Home & Kitchen,Bedsheet,3,1499,0,Credit Card,Pending,4
+ORD0109,27-01-2025,Aarav Sharma,customer109@example.com,Hyderabad,Grocery,Rice,2,2499,20,Credit Card,Pending,8
+ORD0112,16-11-2025,Kiran Patel,customer112@example.com,Hyderabad,Clothing,Kurta,5,1499,15,Credit Card,Pending,8
+ORD0119,29-06-2025,Kiran Patel,customer119@example.com,Bengaluru,Home & Kitchen,Shoes,3,499,5,Debit Card,Pending,2
+ORD0126,22-10-2025,Rahul Kumar,customer.example.com,Chennai,Electronics,Headphones,4,2499,15,Upi,Pending,7
+ORD0129,29-06-2025,Priya Reddy,customer129@example.com,Mumbai,Electronics,Power Bank,2,799,0,Credit Card,Pending,4
+ORD0136,03-02-2025,Ananya Das,customer136@example.com,Bengaluru,Home & Kitchen,Mixer,3,299,20,Upi,Pending,5
+ORD0137,11-02-2025,Rahul Kumar,customer137@example.com,Delhi,Grocery,Biscuits,-1,499,10,Credit Card,Pending,3
+ORD0138,14-10-2025,Ananya Das,customer138@example.com,Delhi,Beauty,Face Wash,4,1499,5,Upi,Pending,7
+ORD0139,08-06-2025,Sneha Rao,customer139@example.com,Bengaluru,Beauty,Shampoo,2,,10,Upi,Pending,4
+ORD0140,21-02-2025,Kiran Patel,customer140@example.com,Vijayawada,Clothing,Jeans,5,199,10,Upi,Pending,10
+ORD0143,15-07-2025,Priya Reddy,customer143@example.com,Chennai,Beauty,Shampoo,5,2499,5,Cash,Pending,5
+ORD0144,11-10-2025,Aarav Sharma,customer144@example.com,Delhi,Electronics,Keyboard,1,299,10,Cash,Pending,5
+ORD0151,04-02-2025,Sneha Rao,customer151@example.com,Vijayawada,Home & Kitchen,Bottle,5,199,15,Upi,Pending,0
+ORD0152,04-02-2025,Kiran Patel,customer152@example.com,Bengaluru,Grocery,Coffee,3,799,0,Upi,Pending,3
+ORD0155,02-07-2025,Aarav Sharma,customer155@example.com,Delhi,Electronics,Power Bank,1,1499,10,Credit Card,Pending,7
+ORD0162,08-05-2025,Sneha Rao,customer162@example.com,Chennai,Home & Kitchen,Biscuits,1,199,5,Debit Card,Pending,9
+ORD0165,18-09-2025,Priya Reddy,customer165@example.com,Delhi,Clothing,Jeans,2,299,5,Credit Card,Pending,8
+ORD0169,27-06-2025,Rahul Kumar,customer169@example.com,Vijayawada,Clothing,Jeans,5,999,0,Debit Card,Pending,9
+ORD0172,05-09-2025,Sneha Rao,customer172@example.com,Chennai,Electronics,Headphones,2,2499,10,Debit Card,Pending,1
+ORD0174,21-09-2025,Priya Reddy,customer174@example.com,Chennai,Grocery,Biscuits,5,299,10,Credit Card,Pending,2
+ORD0178,02-10-2025,Priya Reddy,customer178@example.com,Delhi,Beauty,Moisturizer,1,299,15,Cash,Pending,6
+ORD0180,16-11-2025,Aarav Sharma,customer180@example.com,Mumbai,Home & Kitchen,Mixer,5,299,5,Cash,Pending,6
+ORD0184,19-06-2025,Rahul Kumar,customer184@example.com,Chennai,Grocery,Rice,3,2499,20,Upi,Pending,10
+ORD0190,04-03-2025,Rahul Kumar,customer190@example.com,Delhi,Beauty,Shampoo,5,2499,15,Debit Card,Pending,5
+ORD0191,15-08-2025,Priya Reddy,customer191@example.com,Bengaluru,Electronics,Power Bank,3,3999,5,Upi,Pending,9
+ORD0194,27-11-2025,Priya Reddy,customer194@example.com,Bengaluru,Clothing,T-Shirt,1,299,20,Debit Card,Pending,3
+ORD0196,21-08-2025,Kiran Patel,customer196@example.com,Hyderabad,Beauty,Sunscreen,5,3999,5,Debit Card,Pending,5
+ORD0201,02-03-2025,Priya Reddy,customer201@example.com,Vijayawada,Grocery,Cooking Oil,3,1499,20,Cash,Pending,3
+ORD0202,01-08-2025,Ananya Das,customer202@example.com,Vijayawada,Home & Kitchen,Cookware Set,5,3999,20,Cash,Pending,4
+ORD0203,09-02-2025,Kiran Patel,customer203@example.com,Hyderabad,Beauty,Shampoo,5,299,0,Cash,Pending,10
+ORD0204,24-09-2025,Ananya Das,customer204@example.com,Vijayawada,Beauty,Sunscreen,4,299,5,Credit Card,Pending,2
+ORD0217,10-02-2025,Kiran Patel,customer217@example.com,Bengaluru,Clothing,Jeans,4,1499,0,Credit Card,Pending,
+ORD0220,14-05-2025,Aarav Sharma,customer220@example.com,Chennai,Home & Kitchen,Mixer,3,3999,15,Debit Card,Pending,6
+ORD0222,20-03-2025,Sneha Rao,customer222@example.com,Mumbai,Beauty,Shampoo,2,1499,5,Cash,Pending,8
+ORD0223,08-09-2025,Ananya Das,customer223@example.com,Delhi,Beauty,Moisturizer,4,3999,5,Debit Card,Pending,3
+ORD0228,27-07-2025,Rahul Kumar,customer228@example.com,Chennai,Grocery,Rice,4,799,5,Upi,Pending,1
+ORD0243,30-05-2025,Sneha Rao,customer243@example.com,Vijayawada,Grocery,Coffee,4,799,10,Cash,Pending,7
+ORD0249,13-01-2025,Sneha Rao,customer249@example.com,Delhi,Home & Kitchen,Face Wash,4,299,10,Credit Card,Pending,2
+ORD0250,22-08-2025,Sneha Rao,customer250@example.com,Bengaluru,Clothing,T-Shirt,2,3999,10,Debit Card,Pending,8
+ORD0251,23-01-2025,Ananya Das,customer251@example.com,Bengaluru,Home & Kitchen,Bottle,1,199,10,Upi,Pending,3
+ORD0255,08-09-2025,Sneha Rao,customer255@example.com,Chennai,Clothing,Shoes,5,1499,20,Upi,Pending,10
+ORD0257,01-03-2025,Kiran Patel,customer257@example.com,Hyderabad,Clothing,Biscuits,2,1499,5,Credit Card,Pending,7
+ORD0262,06-10-2025,Kiran Patel,customer262@example.com,Hyderabad,Beauty,Shampoo,3,199,15,Upi,Pending,7
+ORD0263,17-01-2025,Aarav Sharma,customer263@example.com,Delhi,Electronics,Mouse,4,999,10,Credit Card,Pending,2
+ORD0269,15-06-2025,Kiran Patel,customer269@example.com,Vijayawada,Home & Kitchen,Cookware Set,3,1499,20,Cash,Pending,10
+ORD0275,03-06-2025,Ananya Das,customer275@example.com,Hyderabad,Electronics,Keyboard,2,2499,5,Debit Card,Pending,2
+ORD0290,03-03-2025,Priya Reddy,customer290@example.com,Bengaluru,Grocery,Rice,5,199,5,Upi,Pending,7
+ORD0291,17-06-2025,Rahul Kumar,customer291@example.com,Chennai,Electronics,Keyboard,,3999,0,Debit Card,Pending,5
+ORD0303,04-03-2025,Priya Reddy,customer303@example.com,Vijayawada,Home & Kitchen,Mixer,1,3999,0,Upi,Pending,7
+ORD0305,13-09-2025,Aarav Sharma,customer305@example.com,Hyderabad,Clothing,Kurta,4,3999,0,Credit Card,Pending,7
+ORD0307,18-07-2025,Rahul Kumar,customer307@example.com,Chennai,Beauty,Shampoo,3,499,0,Debit Card,Pending,1
+ORD0308,27-10-2025,Priya Reddy,customer308@example.com,Hyderabad,Grocery,Cooking Oil,2,499,0,Cash,Pending,5
+ORD0314,11-03-2025,Ananya Das,customer314@example.com,Bengaluru,Electronics,Power Bank,3,2499,15,Debit Card,Pending,45
+ORD0317,09-02-2025,Priya Reddy,customer317@example.com,Chennai,Electronics,Headphones,2,1499,10,Credit Card,Pending,6
+ORD0323,25-05-2025,Aarav Sharma,customer323@example.com,Vijayawada,Clothing,Shoes,3,799,0,Cash,Pending,10
+ORD0327,14-08-2025,Rahul Kumar,customer327@example.com,Chennai,Clothing,T-Shirt,4,999,5,Upi,Pending,3
+ORD0331,04-02-2025,Sneha Rao,customer331@example.com,Mumbai,Clothing,Kurta,1,2499,20,Debit Card,Pending,5
+ORD0333,30-07-2025,Kiran Patel,customer333@example.com,Hyderabad,Beauty,Sunscreen,3,2499,15,Debit Card,Pending,1
+ORD0335,10-07-2025,Rahul Kumar,customer335@example.com,Delhi,Electronics,Power Bank,1,1499,10,Cash,Pending,8
+ORD0336,15-08-2025,Kiran Patel,customer336@example.com,Vijayawada,Electronics,Headphones,3,999,15,Credit Card,Pending,4
+ORD0339,08-07-2025,Ananya Das,customer339@example.com,Bengaluru,Electronics,Headphones,4,2499,0,Credit Card,Pending,4
+ORD0343,05-08-2025,Rahul Kumar,customer343@example.com,Bengaluru,Grocery,Cooking Oil,4,1499,15,Debit Card,Pending,8
+ORD0345,22-05-2025,Ananya Das,customer345@example.com,Chennai,Electronics,Power Bank,3,999,10,Upi,Pending,4
+ORD0348,29-03-2025,Aarav Sharma,customer348@example.com,Delhi,Home & Kitchen,Mixer,5,499,10,Debit Card,Pending,3
+ORD0349,15-02-2025,Ananya Das,customer349@example.com,Delhi,Grocery,Coffee,2,1499,5,Credit Card,Pending,7
+ORD0350,26-08-2025,Ananya Das,customer350@example.com,Bengaluru,Grocery,Rice,1,3999,0,Debit Card,Pending,8
+ORD0353,18-04-2025,Aarav Sharma,customer353@example.com,Hyderabad,Electronics,Keyboard,2,499,15,Cash,Pending,10
+ORD0357,07-04-2025,Priya Reddy,customer357@example.com,Bengaluru,Clothing,Jeans,2,2499,0,Cash,Pending,3
+ORD0362,25-09-2025,Rahul Kumar,customer362@example.com,Mumbai,Clothing,Jeans,2,1499,15,Credit Card,Pending,1
+ORD0375,18-09-2025,Rahul Kumar,customer375@example.com,Hyderabad,Beauty,Moisturizer,5,799,15,Upi,Pending,1
+ORD0377,24-02-2025,Priya Reddy,customer377@example.com,Bengaluru,Grocery,Biscuits,1,499,150,Debit Card,Pending,2
+ORD0381,23-07-2025,Priya Reddy,customer381@example.com,Chennai,Home & Kitchen,Cookware Set,3,999,15,Credit Card,Pending,7
+ORD0382,11-10-2025,Kiran Patel,customer382@example.com,Delhi,Beauty,Moisturizer,2,799,5,Debit Card,Pending,6
+ORD0383,01-03-2025,Kiran Patel,customer383@example.com,Delhi,Clothing,Shoes,3,3999,20,Credit Card,Pending,9
+ORD0385,16-03-2025,Kiran Patel,customer385@example.com,Hyderabad,Grocery,Rice,1,999,5,Debit Card,Pending,6
+ORD0397,20-01-2025,Priya Reddy,customer397@example.com,Hyderabad,Clothing,Kurta,1,299,0,Cash,Pending,0
+ORD0398,28-07-2025,Sneha Rao,customer398@example.com,Mumbai,Electronics,Power Bank,4,3999,,Credit Card,Pending,1
+ORD0400,07-11-2025,Sneha Rao,customer400@example.com,Hyderabad,Beauty,Sunscreen,1,999,15,Debit Card,Pending,1
+ORD0407,07-05-2025,Rahul Kumar,customer407@example.com,Vijayawada,Home & Kitchen,Cookware Set,2,2499,10,Upi,Pending,6
+ORD0408,06-06-2025,Ananya Das,customer408@example.com,Chennai,Home & Kitchen,Bottle,4,299,5,Cash,Pending,5
+ORD0409,17-11-2025,Kiran Patel,customer409@example.com,Mumbai,Clothing,T-Shirt,1,299,0,Credit Card,Pending,10
+ORD0410,10-10-2025,Rahul Kumar,customer410@example.com,Chennai,Beauty,Sunscreen,3,3999,5,Credit Card,Pending,4
+ORD0416,07-09-2025,Priya Reddy,customer416@example.com,Chennai,Beauty,Sunscreen,4,199,20,Upi,Pending,3
+ORD0428,02-10-2025,Rahul Kumar,customer428@example.com,Delhi,Home & Kitchen,Mixer,4,1499,20,Debit Card,Pending,4
+ORD0432,10-02-2025,Sneha Rao,customer432@example.com,Bengaluru,Electronics,Power Bank,5,199,15,Credit Card,Pending,10
+ORD0434,03-05-2025,Rahul Kumar,customer434@example.com,Delhi,Clothing,Shoes,1,499,0,Upi,Pending,6
+ORD0437,24-06-2025,Kiran Patel,customer437@example.com,Mumbai,Electronics,Power Bank,1,999,20,Upi,Pending,8
+ORD0443,10-09-2025,Priya Reddy,customer443@example.com,Chennai,Electronics,Power Bank,5,999,15,Debit Card,Pending,7
+ORD0451,not available,Aarav Sharma,customer451@example.com,Bengaluru,Grocery,Biscuits,5,999,10,Debit Card,Pending,2
+ORD0460,27-06-2025,Sneha Rao,customer460@example.com,Chennai,Beauty,Moisturizer,4,799,0,Cash,Pending,6
+ORD0461,06-01-2025,Rahul Kumar,customer461@example.com,Bengaluru,Home & Kitchen,Mixer,1,499,10,Credit Card,Pending,9
+ORD0468,26-08-2025,Priya Reddy,customer468@example.com,Bengaluru,Home & Kitchen,Bottle,1,1499,0,Cash,Pending,5
+ORD0472,08-01-2025,Aarav Sharma,customer472@example.com,Vijayawada,Electronics,Mouse,2,999,20,Cash,Pending,4
+ORD0476,05-10-2025,Priya Reddy,customer476@example.com,Chennai,Electronics,Power Bank,4,799,20,Cash,Pending,6
+ORD0485,23-08-2025,Priya Reddy,customer485@example.com,Chennai,Beauty,Sunscreen,4,299,5,Upi,Pending,9
+ORD0490,03-06-2025,Priya Reddy,customer490@example.com,Vijayawada,Beauty,Face Wash,1,2499,20,Credit Card,Pending,6
+ORD0493,15-02-2025,Ananya Das,customer493@example.com,Bengaluru,Electronics,Mouse,2,499,0,Credit Card,Pending,8
+ORD0497,22-10-2025,Sneha Rao,customer497@example.com,Bengaluru,Electronics,Power Bank,1,,15,Cash,Pending,6
+ORD0499,21-03-2025,Priya Reddy,customer499@example.com,Vijayawada,Electronics,Keyboard,1,299,0,Credit Card,Pending,5
+ORD0500,19-08-2025,Priya Reddy,customer500@example.com,Bengaluru,Electronics,Keyboard,4,199,10,Upi,Pending,4
+ORD0001,25-04-2025,Aarav Sharma,customer1@example.com,Hyderabad,Electronics,Mouse,2,299,20,Debit Card,Shipped,1
+ORD0002,16-09-2025,Priya Reddy,customer2@example.com,Hyderabad,Electronics,Mouse,5,199,20,Credit Card,Shipped,4
+ORD0006,21-02-2025,Ananya Das,customer6@example.com,Bengaluru,Clothing,Kurta,4,999,15,Upi,Shipped,3
+ORD0008,16-06-2025,Rahul Kumar,customer8@example.com,Chennai,Home & Kitchen,Mixer,1,,0,Debit Card,Shipped,5
+ORD0009,13-09-2025,Rahul Kumar,customer9@example.com,Vijayawada,Electronics,Keyboard,4,3999,5,Debit Card,Shipped,4
+ORD0011,05-08-2025,Sneha Rao,customer11@example.com,Hyderabad,Electronics,Mouse,5,299,15,Credit Card,Shipped,9
+ORD0013,17-09-2025,Kiran Patel,customer13@example.com,Hyderabad,Home & Kitchen,Cookware Set,1,999,20,Debit Card,Shipped,3
+ORD0016,21-03-2025,Ananya Das,customer16@example.com,Bengaluru,Clothing,Kurta,2,999,15,Upi,Shipped,8
+ORD0017,26-04-2025,Kiran Patel,customer17@example.com,Chennai,Beauty,Shampoo,1,1499,0,Upi,Shipped,10
+ORD0024,08-04-2025,Kiran Patel,customer24@example.com,Delhi,Home & Kitchen,Bottle,3,799,0,Cash,Shipped,6
+ORD0025,30-01-2025,Aarav Sharma,customer25@example.com,Hyderabad,Electronics,Headphones,5,299,5,Cash,Shipped,4
+ORD0027,16-05-2025,Sneha Rao,customer27@example.com,Delhi,Clothing,Kurta,4,499,10,Debit Card,Shipped,2
+ORD0030,20-05-2025,Priya Reddy,customer30@example.com,Hyderabad,Grocery,Coffee,3,799,10,Upi,Shipped,9
+ORD0047,26-08-2025,Kiran Patel,customer47@example.com,Hyderabad,Clothing,Shoes,5,1499,15,Cash,Shipped,9
+ORD0049,20-05-2025,Aarav Sharma,customer49@example.com,Hyderabad,Home & Kitchen,Cookware Set,3,1499,20,Debit Card,Shipped,3
+ORD0050,02-02-2025,Kiran Patel,customer50@example.com,Chennai,Clothing,Shoes,4,2499,10,Credit Card,Shipped,7
+ORD0054,26-01-2025,Priya Reddy,customer54@example.com,Vijayawada,Home & Kitchen,Mixer,3,2499,10,Cash,Shipped,6
+ORD0057,27-08-2025,Kiran Patel,customer57@example.com,Chennai,Clothing,T-Shirt,3,1499,5,Upi,Shipped,3
+ORD0077,22-10-2025,Kiran Patel,customer77@example.com,Hyderabad,Grocery,Rice,5,199,10,Upi,Shipped,3
+ORD0081,23-09-2025,Aarav Sharma,customer81@example.com,Chennai,Home & Kitchen,Cookware Set,3,3999,15,Upi,Shipped,5
+ORD0086,17-08-2025,Rahul Kumar,customer86@example.com,Mumbai,Grocery,Biscuits,5,3999,10,Cash,Shipped,45
+ORD0100,23-07-2025,Sneha Rao,customer100@example.com,Hyderabad,Home & Kitchen,Bottle,5,1499,0,Credit Card,Shipped,5
+ORD0102,02-02-2025,Aarav Sharma,customer102@example.com,Mumbai,Grocery,Keyboard,4,999,15,Debit Card,Shipped,1
+ORD0107,28-10-2025,Priya Reddy,customer107@example.com,Vijayawada,Beauty,Face Wash,2,799,10,Upi,Shipped,5
+ORD0108,26-02-2025,Rahul Kumar,customer108@example.com,Vijayawada,Clothing,Jeans,1,499,0,Debit Card,Shipped,10
+ORD0117,04-09-2025,Kiran Patel,customer117@example.com,Mumbai,Electronics,Power Bank,2,299,10,Credit Card,Shipped,2
+ORD0124,11-05-2025,Aarav Sharma,customer124@example.com,Bengaluru,Clothing,Shoes,3,1499,0,Credit Card,Shipped,7
+ORD0125,14-09-2025,Sneha Rao,customer125@example.com,Vijayawada,Clothing,T-Shirt,5,1499,0,Cash,Shipped,7
+ORD0131,14-08-2025,Ananya Das,customer131@example.com,Bengaluru,Beauty,Moisturizer,1,3999,15,Debit Card,Shipped,5
+ORD0141,16-11-2025,Sneha Rao,customer141@example.com,Vijayawada,Home & Kitchen,Bedsheet,2,3999,0,Credit Card,Shipped,4
+ORD0146,17-07-2025,Aarav Sharma,customer146@example.com,Mumbai,Home & Kitchen,Bedsheet,1,1499,5,Debit Card,Shipped,2
+ORD0148,08-10-2025,Rahul Kumar,customer148@example.com,Bengaluru,Electronics,Keyboard,5,2499,0,Credit Card,Shipped,5
+ORD0150,30-05-2025,Rahul Kumar,customer150@example.com,Hyderabad,Beauty,Shampoo,4,199,20,Credit Card,Shipped,10
+ORD0153,26-08-2025,Aarav Sharma,customer153@example.com,Bengaluru,Electronics,Mouse,4,499,5,Debit Card,Shipped,1
+ORD0154,22-01-2025,Sneha Rao,customer154@example.com,Vijayawada,Grocery,Biscuits,3,999,20,Upi,Shipped,5
+ORD0157,07-10-2025,Aarav Sharma,customer157@example.com,Hyderabad,Home & Kitchen,Bedsheet,3,1499,0,Cash,Shipped,5
+ORD0158,16-08-2025,Ananya Das,customer158@example.com,Chennai,Grocery,Coffee,3,3999,0,Cash,Shipped,10
+ORD0168,10-08-2025,Kiran Patel,customer168@example.com,Delhi,Beauty,Shampoo,5,199,0,Credit Card,Shipped,5
+ORD0175,19-02-2025,Kiran Patel,customer175@example.com,Chennai,Grocery,Biscuits,1,999,15,Credit Card,Shipped,4
+ORD0176,23-03-2025,Rahul Kumar,customer176@example.com,Bengaluru,Clothing,Shoes,4,3999,15,Debit Card,Shipped,1
+ORD0177,21-04-2025,Aarav Sharma,customer177@example.com,Chennai,Electronics,Power Bank,5,1499,0,Cash,Shipped,8
+ORD0181,12-04-2025,Aarav Sharma,customer181@example.com,Mumbai,Grocery,Rice,5,2499,20,Debit Card,Shipped,1
+ORD0186,10-01-2025,Priya Reddy,customer186@example.com,Hyderabad,Clothing,Shoes,4,1499,15,Upi,Shipped,4
+ORD0189,02-06-2025,Rahul Kumar,customer189@example.com,Bengaluru,Clothing,Shoes,3,799,15,Debit Card,Shipped,6
+ORD0192,05-05-2025,Aarav Sharma,customer192@example.com,Vijayawada,Grocery,Rice,1,799,5,Upi,Shipped,7
+ORD0197,23-08-2025,Ananya Das,customer197@example.com,Hyderabad,Clothing,Kurta,3,499,0,Debit Card,Shipped,5
+ORD0198,09-11-2025,Rahul Kumar,customer198@example.com,Delhi,Beauty,Face Wash,4,2499,20,Credit Card,Shipped,7
+ORD0209,25-04-2025,Sneha Rao,customer209@example.com,Mumbai,Clothing,Shoes,1,199,10,Cash,Shipped,9
+ORD0211,16-04-2025,Aarav Sharma,customer211@example.com,Mumbai,Home & Kitchen,Mixer,1,299,20,Upi,Shipped,10
+ORD0213,04-06-2025,Rahul Kumar,customer213@example.com,Bengaluru,Beauty,Moisturizer,2,799,15,Debit Card,Shipped,1
+ORD0224,05-10-2025,Ananya Das,customer224@example.com,Delhi,Clothing,T-Shirt,1,199,0,Cash,Shipped,1
+ORD0227,24-02-2025,Priya Reddy,customer227@example.com,Hyderabad,Grocery,Coffee,1,499,5,Cash,Shipped,6
+ORD0232,18-10-2025,Ananya Das,na,Bengaluru,Electronics,Keyboard,4,1499,15,Credit Card,Shipped,2
+ORD0237,14-02-2025,Kiran Patel,customer237@example.com,Bengaluru,Grocery,Biscuits,2,2499,15,Upi,Shipped,
+ORD0239,14-07-2025,Rahul Kumar,customer239@example.com,Hyderabad,Home & Kitchen,Bedsheet,2,499,10,Credit Card,Shipped,8
+ORD0241,23-08-2025,Aarav Sharma,customer241@example.com,Delhi,Clothing,Shoes,1,499,10,Cash,Shipped,6
+ORD0244,09-10-2025,Sneha Rao,customer244@example.com,Hyderabad,Grocery,Coffee,1,3999,5,Credit Card,Shipped,2
+ORD0245,21-11-2025,Ananya Das,customer245@example.com,Delhi,Home & Kitchen,Cookware Set,3,799,10,Cash,Shipped,7
+ORD0252,19-06-2025,Priya Reddy,customer252@example.com,Mumbai,Clothing,Shoes,5,2499,15,Credit Card,Shipped,3
+ORD0254,23-05-2025,Priya Reddy,customer254@example.com,Delhi,Electronics,Power Bank,1,299,20,Credit Card,Shipped,6
+ORD0265,15-06-2025,Rahul Kumar,customer265@example.com,Mumbai,Grocery,Rice,3,999,20,Debit Card,Shipped,3
+ORD0266,09-03-2025,Priya Reddy,customer.example.com,Hyderabad,Home & Kitchen,Mixer,2,499,10,Debit Card,Shipped,8
+ORD0271,04-06-2025,Ananya Das,customer271@example.com,Chennai,Electronics,Power Bank,2,999,0,Credit Card,Shipped,5
+ORD0276,14-08-2025,Sneha Rao,customer276@example.com,Mumbai,Beauty,Sunscreen,3,799,5,Upi,Shipped,4
+ORD0283,21-03-2025,Kiran Patel,customer283@example.com,Bengaluru,Electronics,Headphones,5,1499,15,Upi,Shipped,5
+ORD0285,06-01-2025,Kiran Patel,customer285@example.com,Hyderabad,Clothing,Kurta,2,3999,10,Cod,Shipped,3
+ORD0289,02-04-2025,Rahul Kumar,customer289@example.com,Bengaluru,Home & Kitchen,Cookware Set,1,2499,5,Cash,Shipped,7
+ORD0293,05-10-2025,Aarav Sharma,customer293@example.com,Chennai,Electronics,Mouse,3,199,10,Upi,Shipped,5
+ORD0297,08-02-2025,Aarav Sharma,customer297@example.com,Chennai,Grocery,Cooking Oil,2,499,20,Debit Card,Shipped,2
+ORD0299,05-06-2025,Rahul Kumar,customer299@example.com,Hyderabad,Grocery,Cooking Oil,5,199,5,Upi,Shipped,2
+ORD0306,19-11-2025,Ananya Das,customer306@example.com,Chennai,Electronics,Kurta,,199,15,Credit Card,Shipped,8
+ORD0309,22-10-2025,Priya Reddy,customer309@example.com,Delhi,Beauty,Shampoo,4,1499,5,Upi,Shipped,10
+ORD0312,08-03-2025,Aarav Sharma,customer312@example.com,Hyderabad,Home & Kitchen,Bottle,3,499,150,Debit Card,Shipped,3
+ORD0315,29-10-2025,Ananya Das,customer315@example.com,Delhi,Beauty,Moisturizer,2,2499,10,Debit Card,Shipped,3
+ORD0318,08-05-2025,Aarav Sharma,customer318@example.com,Hyderabad,Home & Kitchen,Bottle,1,1499,10,Debit Card,Shipped,1
+ORD0319,31-07-2025,Kiran Patel,customer319@example.com,Vijayawada,Home & Kitchen,Mixer,4,2499,10,Cash,Shipped,2
+ORD0320,20-08-2025,Aarav Sharma,customer320@example.com,Mumbai,Home & Kitchen,Bedsheet,1,199,10,Credit Card,Shipped,5
+ORD0321,12-07-2025,Aarav Sharma,customer321@example.com,Hyderabad,Electronics,Power Bank,2,299,20,Cod,Shipped,10
+ORD0325,23-11-2025,Aarav Sharma,customer325@example.com,Hyderabad,Electronics,Power Bank,3,299,15,Credit Card,Shipped,7
+ORD0330,09-04-2025,Aarav Sharma,customer330@example.com,Vijayawada,Home & Kitchen,Mixer,2,199,15,Credit Card,Shipped,4
+ORD0334,13-11-2025,Sneha Rao,customer334@example.com,Bengaluru,Clothing,Kurta,5,2499,0,Cash,Shipped,4
+ORD0340,31-08-2025,Priya Reddy,customer340@example.com,Vijayawada,Grocery,Coffee,5,1499,10,Cash,Shipped,2
+ORD0352,11-06-2025,Rahul Kumar,customer352@example.com,Chennai,Grocery,Cooking Oil,,299,15,Cash,Shipped,6
+ORD0356,03-02-2025,Sneha Rao,customer356@example.com,Hyderabad,Home & Kitchen,Bedsheet,1,999,10,Debit Card,Shipped,7
+ORD0358,05-03-2025,Ananya Das,customer358@example.com,Hyderabad,Clothing,Kurta,3,199,15,Upi,Shipped,9
+ORD0360,16-04-2025,Ananya Das,customer360@example.com,Bengaluru,Beauty,Face Wash,1,999,15,Cash,Shipped,9
+ORD0364,16-02-2025,Rahul Kumar,customer364@example.com,Delhi,Clothing,Shampoo,5,299,0,Cash,Shipped,8
+ORD0378,03-03-2025,Priya Reddy,customer378@example.com,Mumbai,Grocery,Coffee,4,799,15,Credit Card,Shipped,2
+ORD0380,24-10-2025,Sneha Rao,customer380@example.com,Mumbai,Home & Kitchen,Bedsheet,2,499,0,Cash,Shipped,9
+ORD0388,31-05-2025,Priya Reddy,customer388@example.com,Delhi,Beauty,Shampoo,4,499,0,Credit Card,Shipped,9
+ORD0401,20-07-2025,Rahul Kumar,customer401@example.com,Vijayawada,Home & Kitchen,Bedsheet,5,999,5,Credit Card,Shipped,1
+ORD0403,31-07-2025,Priya Reddy,customer403@example.com,Delhi,Clothing,Jeans,5,499,5,Debit Card,Shipped,10
+ORD0404,18-10-2025,Aarav Sharma,customer404@example.com,Vijayawada,Grocery,Coffee,1,3999,20,Upi,Shipped,2
+ORD0411,26-08-2025,Rahul Kumar,customer411@example.com,Delhi,Beauty,Face Wash,5,299,15,Debit Card,Shipped,4
+ORD0412,17-08-2025,Kiran Patel,customer412@example.com,Delhi,Beauty,Shampoo,2,499,20,Credit Card,Shipped,8
+ORD0417,18-03-2025,Kiran Patel,customer417@example.com,Hyderabad,Clothing,T-Shirt,2,499,10,Debit Card,Shipped,4
+ORD0419,10-03-2025,Priya Reddy,customer419@example.com,Hyderabad,Clothing,T-Shirt,5,199,20,Credit Card,Shipped,3
+ORD0421,26-10-2025,Ananya Das,customer421@example.com,Vijayawada,Clothing,Kurta,2,999,5,Cash,Shipped,8
+ORD0422,13-07-2025,Aarav Sharma,customer422@example.com,Mumbai,Beauty,Shampoo,4,499,0,Upi,Shipped,9
+ORD0423,07-11-2025,Kiran Patel,customer423@example.com,Delhi,Beauty,Face Wash,1,499,150,Cash,Shipped,9
+ORD0425,04-09-2025,Ananya Das,customer425@example.com,Delhi,Electronics,Headphones,4,1499,20,Cash,Shipped,7
+ORD0426,12-02-2025,Priya Reddy,customer426@example.com,Bengaluru,Clothing,T-Shirt,3,2499,10,Cash,Shipped,1
+ORD0429,09-07-2025,Rahul Kumar,customer429@example.com,Mumbai,Home & Kitchen,Bedsheet,5,3999,10,Cash,Shipped,7
+ORD0430,2025/13/02,Kiran Patel,customer430@example.com,Delhi,Clothing,Shoes,2,299,5,Upi,Shipped,6
+ORD0431,19-07-2025,Sneha Rao,customer431@example.com,Mumbai,Beauty,Sunscreen,1,299,5,Upi,Shipped,2
+ORD0438,23-06-2025,Aarav Sharma,customer438@example.com,Mumbai,Home & Kitchen,Mixer,4,3999,20,Cash,Shipped,2
+ORD0439,28-04-2025,Kiran Patel,customer439@example.com,Hyderabad,Grocery,Rice,3,2499,10,Cash,Shipped,5
+ORD0441,13-09-2025,Rahul Kumar,customer441@example.com,Bengaluru,Beauty,Shampoo,2,799,5,Credit Card,Shipped,4
+ORD0442,24-02-2025,Kiran Patel,customer442@example.com,Vijayawada,Clothing,T-Shirt,1,299,15,Debit Card,Shipped,9
+ORD0446,08-10-2025,Sneha Rao,customer446@example.com,Mumbai,Grocery,Coffee,3,799,10,Debit Card,Shipped,6
+ORD0447,03-08-2025,Rahul Kumar,customer447@example.com,Chennai,Clothing,Shoes,3,1499,15,Cash,Shipped,3
+ORD0452,26-05-2025,Sneha Rao,customer452@example.com,Delhi,Grocery,Biscuits,3,1499,20,Credit Card,Shipped,2
+ORD0454,10-06-2025,Kiran Patel,customer454@example.com,Vijayawada,Electronics,Mouse,3,999,10,Debit Card,Shipped,5
+ORD0465,29-05-2025,Sneha Rao,customer465@example.com,Hyderabad,Clothing,Kurta,1,3999,20,Credit Card,Shipped,10
+ORD0469,09-04-2025,Aarav Sharma,customer469@example.com,Hyderabad,Home & Kitchen,Cookware Set,3,2499,0,Cash,Shipped,7
+ORD0470,24-08-2025,Sneha Rao,customer470@example.com,Vijayawada,Home & Kitchen,Bedsheet,1,799,15,Upi,Shipped,6
+ORD0473,10-07-2025,Sneha Rao,customer473@example.com,Hyderabad,Electronics,Headphones,1,799,5,Cash,Shipped,10
+ORD0478,10-01-2025,Priya Reddy,customer478@example.com,Delhi,Electronics,Power Bank,5,1499,20,Cash,Shipped,2
+ORD0484,09-04-2025,Ananya Das,customer484@example.com,Mumbai,Clothing,Jeans,5,799,20,Upi,Shipped,9
+ORD0488,04-06-2025,Priya Reddy,customer488@example.com,Bengaluru,Electronics,Power Bank,1,999,5,Upi,Shipped,1
+ORD0494,10-08-2025,Priya Reddy,customer494@example.com,Mumbai,Beauty,Moisturizer,3,2499,5,Upi,Shipped,2
+ORD0003,23-03-2025,Priya Reddy,customer3@example.com,Mumbai,Home & Kitchen,Cookware Set,4,1499,10,Debit Card,Delivered,6
+ORD0004,03-07-2025,Ananya Das,customer4@example.com,Hyderabad,Electronics,Mouse,3,999,0,Cash,Delivered,9
+ORD0012,02-10-2025,Rahul Kumar,customer12@example.com,Mumbai,Grocery,Biscuits,3,1499,0,Upi,Delivered,3
+ORD0015,06-09-2025,Ananya Das,customer15@example.com,Mumbai,Clothing,Shoes,1,499,5,Upi,Delivered,9
+ORD0018,28-04-2025,Aarav Sharma,customer18@example.com,Hyderabad,Clothing,Jeans,1,199,10,Upi,Delivered,5
+ORD0022,04-10-2025,Priya Reddy,wrong-email,Mumbai,Home & Kitchen,Mixer,1,299,150,Upi,Delivered,8
+ORD0023,26-03-2025,Rahul Kumar,customer23@example.com,Vijayawada,Home & Kitchen,Mixer,4,199,15,Cash,Delivered,5
+ORD0026,14-11-2025,Kiran Patel,customer26@example.com,Hyderabad,Home & Kitchen,Bedsheet,1,2499,20,Credit Card,Delivered,5
+ORD0028,03-10-2025,Rahul Kumar,customer28@example.com,Chennai,Electronics,Headphones,2,999,5,Upi,Delivered,4
+ORD0031,21-11-2025,Aarav Sharma,customer31@example.com,Bengaluru,Home & Kitchen,Bedsheet,4,999,0,Upi,Delivered,3
+ORD0038,25-02-2025,Ananya Das,customer38@example.com,Vijayawada,Grocery,Coffee,5,2499,10,Debit Card,Delivered,7
+ORD0044,01-05-2025,Priya Reddy,customer44@example.com,Mumbai,Grocery,Rice,3,799,5,Debit Card,Delivered,1
+ORD0046,06-08-2025,Sneha Rao,customer46@example.com,Delhi,Grocery,T-Shirt,2,499,20,Upi,Delivered,9
+ORD0056,16-01-2025,Kiran Patel,customer.example.com,Delhi,Clothing,Jeans,2,799,0,Upi,Delivered,4
+ORD0059,27-06-2025,Aarav Sharma,customer59@example.com,Delhi,Grocery,Coffee,5,2499,10,Upi,Delivered,1
+ORD0071,25-09-2025,Rahul Kumar,customer71@example.com,Hyderabad,Clothing,Shoes,4,3999,15,Cash,Delivered,5
+ORD0072,17-04-2025,Priya Reddy,customer72@example.com,Mumbai,Beauty,Shampoo,2,999,0,Upi,Delivered,3
+ORD0073,29-07-2025,Aarav Sharma,customer73@example.com,Bengaluru,Beauty,Shampoo,4,3999,10,Credit Card,Delivered,5
+ORD0074,30-04-2025,Aarav Sharma,customer74@example.com,Delhi,Grocery,Cooking Oil,3,799,15,Cash,Delivered,3
+ORD0075,2025/13/02,Aarav Sharma,customer75@example.com,Vijayawada,Grocery,Biscuits,3,999,15,Upi,Delivered,5
+ORD0079,24-03-2025,Rahul Kumar,customer79@example.com,Bengaluru,Home & Kitchen,Mixer,3,2499,15,Debit Card,Delivered,9
+ORD0083,26-04-2025,Ananya Das,customer83@example.com,Hyderabad,Beauty,Shampoo,1,3999,0,Cash,Delivered,8
+ORD0085,22-05-2025,Rahul Kumar,customer85@example.com,Mumbai,Clothing,T-Shirt,4,1499,20,Credit Card,Delivered,5
+ORD0093,09-11-2025,Kiran Patel,customer93@example.com,Vijayawada,Clothing,Jeans,4,799,15,Credit Card,Delivered,4
+ORD0103,19-02-2025,Sneha Rao,customer103@example.com,Bengaluru,Electronics,Power Bank,2,499,15,Cash,Delivered,9
+ORD0113,28-02-2025,Sneha Rao,customer113@example.com,Mumbai,Beauty,Shampoo,5,799,15,Cash,Delivered,7
+ORD0115,16-02-2025,Aarav Sharma,customer115@example.com,Delhi,Clothing,Kurta,1,299,15,Cash,Delivered,3
+ORD0116,30-07-2025,Rahul Kumar,customer116@example.com,Hyderabad,Beauty,Moisturizer,3,499,0,Debit Card,Delivered,6
+ORD0120,29-09-2025,Sneha Rao,customer120@example.com,Delhi,Clothing,Kurta,2,2499,15,Upi,Delivered,3
+ORD0121,27-01-2025,Aarav Sharma,customer121@example.com,Bengaluru,Grocery,Rice,2,499,20,Debit Card,Delivered,5
+ORD0130,01-04-2025,Kiran Patel,customer130@example.com,Mumbai,Clothing,Shoes,4,3999,20,Credit Card,Delivered,10
+ORD0132,08-06-2025,Aarav Sharma,customer132@example.com,Hyderabad,Beauty,Moisturizer,4,3999,0,Upi,Delivered,5
+ORD0134,19-08-2025,Kiran Patel,customer134@example.com,Chennai,Beauty,Shampoo,1,1499,0,Credit Card,Delivered,1
+ORD0147,27-05-2025,Sneha Rao,customer147@example.com,Vijayawada,Grocery,Rice,4,499,15,Credit Card,Delivered,0
+ORD0159,23-11-2025,Ananya Das,customer159@example.com,Bengaluru,Home & Kitchen,Cookware Set,4,1499,20,Upi,Delivered,1
+ORD0160,06-03-2025,Rahul Kumar,customer160@example.com,Mumbai,Clothing,Shoes,1,799,10,Cash,Delivered,10
+ORD0167,06-03-2025,Sneha Rao,customer167@example.com,Chennai,Beauty,Moisturizer,3,299,15,Cash,Delivered,3
+ORD0170,15-09-2025,Ananya Das,customer170@example.com,Vijayawada,Grocery,Coffee,2,499,5,Debit Card,Delivered,10
+ORD0171,25-11-2025,Kiran Patel,customer171@example.com,Hyderabad,Electronics,Mouse,5,999,5,Upi,Delivered,10
+ORD0185,26-10-2025,Ananya Das,customer185@example.com,Bengaluru,Home & Kitchen,Mixer,4,499,20,Credit Card,Delivered,3
+ORD0187,12-03-2025,Rahul Kumar,customer187@example.com,Mumbai,Home & Kitchen,Mixer,5,799,20,Cash,Delivered,9
+ORD0193,12-03-2025,Ananya Das,customer193@example.com,Vijayawada,Grocery,Biscuits,1,499,15,Cash,Delivered,8
+ORD0200,14-05-2025,Ananya Das,customer200@example.com,Bengaluru,Grocery,Rice,3,799,0,Debit Card,Delivered,8
+ORD0206,22-07-2025,Kiran Patel,customer206@example.com,Delhi,Home & Kitchen,Bottle,3,199,5,Debit Card,Delivered,1
+ORD0207,05-02-2025,Sneha Rao,customer207@example.com,Bengaluru,Home & Kitchen,Cookware Set,4,199,10,Upi,Delivered,3
+ORD0218,07-04-2025,Priya Reddy,customer218@example.com,Chennai,Grocery,Coffee,5,799,15,Upi,Delivered,5
+ORD0219,03-09-2025,Priya Reddy,customer219@example.com,Vijayawada,Electronics,Power Bank,2,799,15,Credit Card,Delivered,5
+ORD0225,19-03-2025,Sneha Rao,customer225@example.com,Vijayawada,Home & Kitchen,Bedsheet,1,799,20,Credit Card,Delivered,1
+ORD0231,02-04-2025,Kiran Patel,customer231@example.com,Hyderabad,Electronics,Keyboard,3,199,5,Debit Card,Delivered,7
+ORD0233,20-02-2025,Rahul Kumar,customer233@example.com,Delhi,Beauty,Sunscreen,4,799,0,Debit Card,Delivered,6
+ORD0235,13-11-2025,Aarav Sharma,customer235@example.com,Delhi,Beauty,Moisturizer,3,799,0,Cash,Delivered,3
+ORD0238,02-11-2025,Aarav Sharma,customer238@example.com,Hyderabad,Electronics,Power Bank,5,1499,15,Debit Card,Delivered,7
+ORD0247,08-05-2025,Aarav Sharma,customer247@example.com,Delhi,Beauty,Sunscreen,3,499,20,Upi,Delivered,6
+ORD0248,13-05-2025,Rahul Kumar,customer248@example.com,Hyderabad,Home & Kitchen,Mixer,2,799,15,Upi,Delivered,8
+ORD0261,21-05-2025,Sneha Rao,customer261@example.com,Vijayawada,Electronics,Mouse,2,999,5,Debit Card,Delivered,9
+ORD0268,17-02-2025,Kiran Patel,customer268@example.com,Vijayawada,Home & Kitchen,Mixer,4,1499,0,Debit Card,Delivered,4
+ORD0270,20-02-2025,Priya Reddy,customer270@example.com,Bengaluru,Home & Kitchen,Mixer,4,199,0,Upi,Delivered,8
+ORD0272,22-07-2025,Ananya Das,customer272@example.com,Bengaluru,Electronics,Headphones,3,799,15,Credit Card,Delivered,2
+ORD0273,09-03-2025,Ananya Das,customer273@example.com,Vijayawada,Grocery,Mouse,5,799,20,Cash,Delivered,1
+ORD0274,05-08-2025,Priya Reddy,customer274@example.com,Delhi,Electronics,Mouse,2,3999,0,Debit Card,Delivered,2
+ORD0277,29-10-2025,Rahul Kumar,customer277@example.com,Hyderabad,Electronics,Keyboard,4,1499,15,Credit Card,Delivered,4
+ORD0280,04-07-2025,Kiran Patel,customer280@example.com,Hyderabad,Home & Kitchen,Mixer,3,499,15,Upi,Delivered,6
+ORD0284,06-05-2025,Sneha Rao,customer284@example.com,Delhi,Home & Kitchen,Bottle,1,2499,0,Credit Card,Delivered,5
+ORD0286,16-01-2025,Kiran Patel,customer286@example.com,Vijayawada,Grocery,Rice,3,2499,10,Debit Card,Delivered,5
+ORD0288,27-04-2025,Aarav Sharma,customer288@example.com,Bengaluru,Clothing,Jeans,5,199,0,Upi,Delivered,1
+ORD0298,28-07-2025,Sneha Rao,customer298@example.com,Chennai,Clothing,Kurta,1,1499,5,Cash,Delivered,8
+ORD0300,03-06-2025,Sneha Rao,customer300@example.com,Bengaluru,Clothing,Shoes,3,499,0,Cash,Delivered,9
+ORD0302,26-10-2025,Aarav Sharma,customer302@example.com,Chennai,Clothing,T-Shirt,5,999,0,Debit Card,Delivered,4
+ORD0311,16-02-2025,Priya Reddy,customer311@example.com,Vijayawada,Grocery,Rice,,799,20,Cash,Delivered,9
+ORD0313,27-09-2025,Ananya Das,customer313@example.com,Delhi,Beauty,Sunscreen,3,299,10,Credit Card,Delivered,10
+ORD0324,04-07-2025,Rahul Kumar,customer324@example.com,Chennai,Beauty,Sunscreen,1,2499,0,Credit Card,Delivered,4
+ORD0326,25-11-2025,Rahul Kumar,customer326@example.com,Chennai,Home & Kitchen,Mixer,5,2499,5,Debit Card,Delivered,6
+ORD0338,30-03-2025,Priya Reddy,customer338@example.com,Chennai,Beauty,Face Wash,2,799,0,Credit Card,Delivered,8
+ORD0341,25-03-2025,Ananya Das,customer341@example.com,Hyderabad,Grocery,Cooking Oil,5,799,5,Cash,Delivered,4
+ORD0342,05-01-2025,Kiran Patel,customer342@example.com,Delhi,Grocery,Rice,4,499,5,Cash,Delivered,4
+ORD0344,04-01-2025,Ananya Das,customer344@example.com,Delhi,Grocery,Coffee,5,1499,20,Cash,Delivered,5
+ORD0346,04-11-2025,Ananya Das,customer346@example.com,Mumbai,Clothing,T-Shirt,4,1499,5,Credit Card,Delivered,8
+ORD0355,03-01-2025,Rahul Kumar,customer355@example.com,Bengaluru,Electronics,Keyboard,2,799,10,Credit Card,Delivered,2
+ORD0359,11-01-2025,Sneha Rao,customer359@example.com,Hyderabad,Beauty,Sunscreen,1,299,15,Upi,Delivered,2
+ORD0365,21-02-2025,Rahul Kumar,customer365@example.com,Bengaluru,Grocery,Coffee,2,199,10,Cash,Delivered,7
+ORD0366,12-03-2025,Sneha Rao,customer366@example.com,Hyderabad,Electronics,Power Bank,2,1499,10,Upi,Delivered,2
+ORD0367,25-07-2025,Sneha Rao,customer367@example.com,Bengaluru,Grocery,Biscuits,4,3999,10,Credit Card,Delivered,7
+ORD0368,23-03-2025,Sneha Rao,customer368@example.com,Hyderabad,Clothing,Shoes,1,2499,20,Credit Card,Delivered,3
+ORD0369,08-03-2025,Sneha Rao,customer369@example.com,Chennai,Beauty,Sunscreen,4,3999,0,Debit Card,Delivered,1
+ORD0370,26-09-2025,Kiran Patel,customer370@example.com,Bengaluru,Electronics,Headphones,5,799,10,Debit Card,Delivered,7
+ORD0372,09-09-2025,Rahul Kumar,customer372@example.com,Chennai,Home & Kitchen,Bottle,3,799,10,Credit Card,Delivered,9
+ORD0374,12-09-2025,Sneha Rao,customer374@example.com,Hyderabad,Home & Kitchen,Bottle,1,299,15,Debit Card,Delivered,9
+ORD0384,13-01-2025,Ananya Das,customer384@example.com,Chennai,Grocery,Rice,4,499,0,Upi,Delivered,4
+ORD0387,09-05-2025,Ananya Das,customer387@example.com,Mumbai,Grocery,Coffee,2,3999,5,Upi,Delivered,10
+ORD0390,20-03-2025,Ananya Das,customer390@example.com,Chennai,Grocery,Coffee,3,199,20,Credit Card,Delivered,8
+ORD0391,12-06-2025,Kiran Patel,customer391@example.com,Mumbai,Beauty,Face Wash,,799,5,Debit Card,Delivered,9
+ORD0392,21-03-2025,Rahul Kumar,customer392@example.com,Chennai,Clothing,Kurta,2,,10,Cash,Delivered,5
+ORD0393,28-02-2025,Ananya Das,customer393@example.com,Mumbai,Clothing,Jeans,3,3999,5,Cash,Delivered,1
+ORD0395,01-06-2025,Aarav Sharma,customer395@example.com,Chennai,Beauty,Face Wash,2,1499,20,Cash,Delivered,3
+ORD0396,18-04-2025,Priya Reddy,customer396@example.com,Mumbai,Beauty,Sunscreen,2,2499,0,Upi,Delivered,2
+ORD0399,25-11-2025,Aarav Sharma,customer399@example.com,Delhi,Home & Kitchen,Bottle,5,299,20,Upi,Delivered,6
+ORD0402,22-01-2025,Kiran Patel,customer402@example.com,Mumbai,Beauty,Face Wash,1,2499,20,Credit Card,Delivered,5
+ORD0420,26-05-2025,Kiran Patel,customer420@example.com,Vijayawada,Grocery,Biscuits,1,799,15,Cash,Delivered,8
+ORD0427,12-07-2025,Rahul Kumar,customer427@example.com,Mumbai,Beauty,Face Wash,2,1499,15,Upi,Delivered,3
+ORD0435,05-02-2025,Kiran Patel,customer435@example.com,Chennai,Home & Kitchen,Bedsheet,1,999,20,Credit Card,Delivered,6
+ORD0444,27-09-2025,Aarav Sharma,customer444@example.com,Mumbai,Clothing,Kurta,4,3999,20,Credit Card,Delivered,7
+ORD0448,19-05-2025,Priya Reddy,customer448@example.com,Vijayawada,Beauty,Shampoo,2,2499,15,Credit Card,Delivered,3
+ORD0450,25-03-2025,Sneha Rao,na,Hyderabad,Beauty,Face Wash,1,799,10,Upi,Delivered,8
+ORD0457,15-05-2025,Ananya Das,customer457@example.com,Mumbai,Home & Kitchen,Mixer,5,499,0,Upi,Delivered,5
+ORD0467,30-04-2025,Sneha Rao,customer467@example.com,Delhi,Clothing,Jeans,1,499,0,Cash,Delivered,6
+ORD0471,10-05-2025,Rahul Kumar,customer471@example.com,Delhi,Clothing,T-Shirt,4,999,5,Upi,Delivered,4
+ORD0474,02-07-2025,Sneha Rao,customer474@example.com,Delhi,Grocery,Cooking Oil,2,,5,Upi,Delivered,6
+ORD0477,29-09-2025,Rahul Kumar,customer477@example.com,Bengaluru,Home & Kitchen,Bedsheet,2,3999,10,Credit Card,Delivered,8
+ORD0480,08-03-2025,Aarav Sharma,customer480@example.com,Mumbai,Electronics,Mouse,2,199,5,Upi,Delivered,4
+ORD0483,06-02-2025,Kiran Patel,customer483@example.com,Mumbai,Electronics,Headphones,3,299,5,Debit Card,Delivered,2
+ORD0489,20-01-2025,Priya Reddy,customer489@example.com,Mumbai,Grocery,Coffee,4,1499,5,Credit Card,Delivered,6
+ORD0491,01-11-2025,Sneha Rao,customer491@example.com,Vijayawada,Home & Kitchen,Bottle,3,199,20,Cash,Delivered,1
+ORD0498,06-06-2025,Sneha Rao,customer498@example.com,Bengaluru,Clothing,Jeans,2,1499,20,Debit Card,Delivered,8
+ORD0068,01-10-2025,Aarav Sharma,customer68@example.com,Vijayawada,Grocery,Coffee,2,999,0,Debit Card,In Transit,3
+ORD0106,25-11-2025,Rahul Kumar,customer106@example.com,Chennai,Electronics,Keyboard,5,199,0,Upi,In Transit,3
+ORD0230,28-09-2025,Ananya Das,customer230@example.com,Chennai,Home & Kitchen,Mixer,1,799,5,Debit Card,In Transit,5
+ORD0310,30-06-2025,Priya Reddy,customer310@example.com,Delhi,Grocery,Biscuits,5,499,20,Debit Card,In Transit,9
+ORD0351,29-09-2025,Priya Reddy,customer351@example.com,Mumbai,Clothing,Jeans,3,2499,0,Upi,In Transit,4
+ORD0466,19-03-2025,Aarav Sharma,customer466@example.com,Vijayawada,Home & Kitchen,Bedsheet,1,199,5,Debit Card,In Transit,5
